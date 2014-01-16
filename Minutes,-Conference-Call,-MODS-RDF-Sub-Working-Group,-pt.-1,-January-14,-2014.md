@@ -26,3 +26,10 @@ Note: Corrected.
 All participants on the call volunteered to be principally responsible for two topics on the list. If others are interested in one of the topics already assigned, they can either volunteer to work on it as well or contribute by using the comment feature on GitHub and/or adding use cases.
 
 MJ: Nos. 12 and 6 (Principal Name, Principal title, and Name/Title ; Vocabulary term as object of a triple: Should MODS RDF use the same property for expressing a vocabulary term as literal or URI?)
+
+Rob: Nos. 8 and 9 (Type attributes for abstract, accessCondition, tableOfContents, and targetAudience ; Enumerated types for titleInfo and relatedItem)
+
+Jeff: Nos. 2 and 5 (Defining properties for roles ; Authorities: Should MODS RDF adopt the BIBFRAME approach (abstraction layer)?)
+Jeff asked to collaborate with somebody who is familiar and in favor of the BIBFRAME approach (Ray or Rebecca?)
+
+Melanie: Nos. 10 and 3 (Superfluous Wrappers or Top Level Elements ; Type attributes for note)

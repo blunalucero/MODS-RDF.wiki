@@ -13,4 +13,16 @@ Note: Corrected.
 4) New topics added:
 4.1) Relationship to MADS/RDF: Addressed indirectly within some of the existing topics, but the group felt it would be useful to also address this explicitly.
 4.2) Duplicate elements such as genre as a top level element and a subelement in under subject.
-4.3) Everybody is encouraged to add new issues/topics any time as encountered.
+4.3) RelatedItem: Should this section focus on expressing relationships to other element sets rather than wrapping another element set into the existing one? Jeff noted that related descriptions could be created on the fly.
+4.4) Everybody is encouraged to add new issues/topics any time as encountered.
+
+5) It was noted that some differences in opinion on what needs to be brought over from MODS XML is based on whether one is interested in converting MARC records vs. descriptions created for digital objects.
+
+6) Note: The group discussed the usefulness of the note element in a linked data environment. It was agreed that the work of this group should also result in some guidance on how to make data more useful in RDF rather than simply bringing it over. However, for MODS users who are simply interested in converting the data into RDF the property note will need to be retained, but without the type attributes.
+
+7) Jeff will provide snippets of his solutions used in VRA/RDF for some of the issues on the topic list.
+
+8) Assignments:
+All participants on the call volunteered to be principally responsible for two topics on the list. If others are interested in one of the topics already assigned, they can either volunteer to work on it as well or contribute by using the comment feature on GitHub and/or adding use cases.
+
+MJ: Nos. 12 and 6 (Principal Name, Principal title, and Name/Title ; Vocabulary term as object of a triple: Should MODS RDF use the same property for expressing a vocabulary term as literal or URI?)

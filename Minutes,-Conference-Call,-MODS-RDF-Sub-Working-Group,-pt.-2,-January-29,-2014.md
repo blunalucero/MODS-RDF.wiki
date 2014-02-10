@@ -16,7 +16,7 @@ Present: Melanie Wacker, Brian Luna Lucero, Kathryn Pope, Ray Denenberg, Rebecca
   - AK and BL will collaborate on this topic.
 6. Abstraction/Authorities
   - (RD) Bibframe mandates an abstraction layer, MODS RDF should not be so strict.
-    Comment (RD): BIBFRAME abstraction layer decision seems to be in a state of flux at the moment. RD and RG will investigate further.
+         Comment (RD) 2/10/14: BIBFRAME abstraction layer decision seems to be in a state of flux at the moment. RD and RG will investigate further.
   - RD and RG will advise on bibframe approach with JM.
   - (RD) Topics 13, 5, and 1 all related to this one.
 7. Notes

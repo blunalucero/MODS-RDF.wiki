@@ -14,9 +14,9 @@ The following note types should be carried over into MODS RDF and expressed as p
 * Ownership (MODS; BF:custodialHistory) 
 * Statement of responsibility (MODS; BF:responsibilityStatement) 
 * Thesis (MODS; BF: dissertationNote)
-* Funding (MODS; BF)
-* Exhibitions (MODS; BF)
-* Medium of performance (MODS; BF)
+* Funding (MODS)
+* Exhibitions (MODS)
+* Medium of performance (MODS; BF: musicMediumNote (Literal), musicMedium (URI))
 
 Also considered were the note types used under physicalDescription. 
 Only the general note should be carried over into MODS RDF, but none of the note types.

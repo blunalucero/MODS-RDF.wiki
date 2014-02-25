@@ -10,7 +10,7 @@ The following note types should be carried over into MODS RDF and expressed as p
 * Acquisition (MODS; BF: immediateAcquisition) 
 * Citation/reference (MODS, BF: preferredCitation) 
 * Credits (MODS: creation/production credits; BF:creditsNote) 
-* Performers (MODS; BF) 
+* Performers (MODS; BF: performerNote) 
 * Ownership (MODS; BF:custodialHistory) 
 * Statement of responsibility (MODS; BF:responsibilityStatement) 
 * Thesis (MODS; BF: dissertationNote)

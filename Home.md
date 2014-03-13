@@ -12,7 +12,7 @@ The basis for this work will be the [LC MODS RDF ontology, and stylesheet.](http
 ### [Meeting Minutes and Notes](http://github.com/blunalucero/MODS-RDF/wiki/Meeting-Notes)
 [This page](http://github.com/blunalucero/MODS-RDF/wiki/Meeting-Notes) links to includes minutes, notes and agendas (when available) for both the main Working Group as well as any Sub-Groups.
 
-### Resources
+### [Resources](https://github.com/blunalucero/MODS-RDF/wiki/Resources)
 Resources, including discussion papers, websites, sample records, etc., can be found [at this page](https://github.com/blunalucero/MODS-RDF/wiki/Resources).
 
 ### Related Projects

@@ -84,7 +84,7 @@ As part of this discussion, the decision was made to establish a working group (
 
 ### Myung-ja Ha's project on combining MODS/RDF & schema.org
 
-    Myung-ja Ha: There were time restrictions, which is why we looked at other schemas. We wanted to make our data available on the web. We ended up just using schema.org for that reason, and are happy with the results. It is more about the idea of how we are going to use the RDF data - is RDF a data exchange or sharing the resources with the web. We went with sharing the resources rather than engaging in a data exchange. Because schema.org only was used, it is a simplified representation of the MODS data.
+Myung-ja Ha: There were time restrictions, which is why we looked at other schemas. We wanted to make our data available on the web. We ended up just using schema.org for that reason, and are happy with the results. It is more about the idea of how we are going to use the RDF data - is RDF a data exchange or sharing the resources with the web. We went with sharing the resources rather than engaging in a data exchange. Because schema.org only was used, it is a simplified representation of the MODS data.
 
 ### Melanie Wacker: Workflow moving forward - Should we set a timeline for comments?
 * Ray Denenberg: We have two different types in this group. 

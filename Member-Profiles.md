@@ -1,6 +1,6 @@
 [**Bridget Almas**](mailto:bridget.almas@tufts.edu), Perseus Digital Library, Tufts University
-     * Related Project(s): [Perseus Catalog](http://catalog.perseus.org)
-     * Statement of interest(s): We need to make our MODS catalog records accessible as RDF. See http://tinyurl.com/pb6zd56 for more info
+* Related Project(s): [Perseus Catalog](http://catalog.perseus.org)
+* Statement of interest(s): We need to make our MODS catalog records accessible as RDF. See http://tinyurl.com/pb6zd56 for more info
 
 [**Ray Denenberg**](mailto:rden@loc.gov), Library of Congress
      * Related Project(s): BIBFRAME

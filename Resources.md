@@ -11,4 +11,4 @@ Here are resources and references for the MODS/RDF project, including discussion
 * modsrdf Discussion Points Nov. 4, 2013.doc
 * [MODS RDF Ontology: Authorities (Ray Denenberg, Library of Congress, November 6, 2013)](
 http://github.com/blunalucero/MODS-RDF/blob/master/Discussion%20paper:%20MODS%20RDF%20Authorities)
-* [MODS RDF Ontology: Principal Name, Principal title, and Name/Title (Ray Devenberg, Library of Congress, December 13, 2013)](http://github.com/blunalucero/MODS-RDF/blob/master/Discussion%20paper%20on%20Principal%20Name%2C%20Principal%20Title%20and%20Name%20Title)
+* [MODS RDF Ontology: Principal Name, Principal title, and Name/Title (Ray Devenberg, Library of Congress, December 13, 2013)](http://github.com/blunalucero/MODS-RDF/blob/master/Discussion%20paper:%20Principal%20Name,%20Principal%20Title%20and%20Name%20Title)

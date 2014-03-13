@@ -26,7 +26,7 @@ As part of this discussion, the decision was made to establish a working group (
 * General consensus on using Github
 * An agreement to maintain a monthly call-in meeting schedule
 * A comment that most work will need to be conducted on the listserv
-* * A second comment that people should please use the listserv rather than personal emails (please!)
+     * A second comment that people should please use the listserv rather than personal emails (please!)
 
 
 ### To-dos
@@ -61,19 +61,19 @@ As part of this discussion, the decision was made to establish a working group (
 ### Work-flow, going forward
 **Step 1 is a philosophical step of confirming we are in agreement**
 * Robert Hilliker: Interoperability is a primary goal. 
-* * Schema.org is doing good work. This is the type of interoperability we should attempt to achieve
+     * Schema.org is doing good work. This is the type of interoperability we should attempt to achieve
 * Ray Denenberg: With regards to schema.org, there is some resistance when considering the bibframe work. 
-* * schema.org does not meet the needs of the community we are trying to serve; it is simplistic.
+     * schema.org does not meet the needs of the community we are trying to serve; it is simplistic.
 * Ray Denenberg: With regards to multiple vocabularies, there is a balance between interoperability and control
 * Robert Hilliker: Will bibframe subsume or supersede the work done with MODS/RDF that has its own ontology?
 * Nate Trail: Bibframe is overarching & intended to cut across several communities. It is possible that MODS/RDF could be an adoption of bibframe.
 * Melanie Wacker: would it be useful to look at how MODS/RDF & bibframe map?
 * Ray Denenberg: MODS/RDF was started before bibframe, but when bibframe was started many of the MODS/RDF decisions were revisited. 
-* * With that perspective (of having done bibframe), we would do MODS/RDF differently now. The documents sent out reflect that perspective. 
-* * MODS/RDF should not recreate bibframe, but the decision framework used in bibframe should be taken into account when thinking about MODS/RDF
+     * With that perspective (of having done bibframe), we would do MODS/RDF differently now. The documents sent out reflect that perspective. 
+     * MODS/RDF should not recreate bibframe, but the decision framework used in bibframe should be taken into account when thinking about MODS/RDF
 * Melanie Wacker: So, reuse vocabularies or not?
 * Jeff Mixter: This may be more a question of structure. 
-* * e.g., Does it have to be SKOS concept, or could VIAF type alternative be used?
+     * e.g., Does it have to be SKOS concept, or could VIAF type alternative be used?
 * Ray Denenberg: The treating authorities paper gives some ideas on this question [please take a look at this]
 * Jeff Mixter: That seems to be an appropriate way to address it within the library community, but it may not be a widely understood concept in the broader semantic web context
 * Esme Cowles: This really goes back to the question of modeling languages. It is necessary to make choices with regards to who they want to be interoperable with, and balance the broader interoperability opportunities.
@@ -88,9 +88,9 @@ As part of this discussion, the decision was made to establish a working group (
 
 ### Melanie Wacker: Workflow moving forward - Should we set a timeline for comments?
 * Ray Denenberg: We have two different types in this group. 
-* * 1) Those interested in RDF, ontologies, vocabulary, etc. 
-* * 2) Those interested in what information we are trying to represent i.e., what is there in MODS we want to represent in RDF. 
-* * These are 2 components of the work that needs to be done. It is unclear if there is anyone other than Ray Denenberg, Rebecca Guenther, Melanie Wacker who is in group 2...
+     * 1) Those interested in RDF, ontologies, vocabulary, etc. 
+     * 2) Those interested in what information we are trying to represent i.e., what is there in MODS we want to represent in RDF. 
+     * These are 2 components of the work that needs to be done. It is unclear if there is anyone other than Ray Denenberg, Rebecca Guenther, Melanie Wacker who is in group 2...
 * Jeff Mixter: This may be overly generalized. My interest is driven by models & use-cases.
 * Rebecca Guenther: My experience in looking at how you can connect to more general vocabs is that frequently the semantics are different from the very specific vocabularies that are used in MODS. B/c of this it works better to relate the schema through sub-properties - because of the semantics mismatches.
 * Bridget Almas: From the Perseus perspective, we have lots of MODS data that we would like to make available through RDF. We need to look at why we chose MODS, and what information what might be lost in the conversion to RDF.
@@ -102,12 +102,12 @@ As part of this discussion, the decision was made to establish a working group (
 * [ ] Working Group (WG) Volunteers: Jeff Mixter, Melanie Wacker, Robert Hilliker, Myung-ja Ha, Someone from Tufts (Bridget Almas volunteered you)
 * [ ] Send out WG Volunteer call
 * [ ] Topic list should be started 
-* * e.g. Type, Title, updated with latest thinking. 
-* * Melanie can assign people to write on different topics e.g. MODS origin info. 
-* * This can be started on Github
+     * e.g. Type, Title, updated with latest thinking. 
+     * Melanie can assign people to write on different topics e.g. MODS origin info. 
+     * This can be started on Github
 * [ ] Send out volunteer topic list
 * [ ] Add use cases to Github in XML 
-* * e.g. Sample MODS records, where the record is extracted to the level of the use the record is meant to represent
+     * e.g. Sample MODS records, where the record is extracted to the level of the use the record is meant to represent
 * [ ] Volunteer prompt to submit use-cases
 
 ### Call frequency

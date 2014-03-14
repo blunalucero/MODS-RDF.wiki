@@ -13,7 +13,7 @@ The kick-off calls were [Monday, 1/14](http://github.com/blunalucero/MODS-RDF/wi
 ### Assignments:
 If others are interested in one of the topics already assigned, they can either volunteer to work on it as well or contribute by using the issues feature on GitHub and/or adding use cases.
 
-* Myung-ja Ha: Nos. 12 and 6
+* Myung-ja Han: Nos. 12 and 6
      * [Principal Name](http://github.com/blunalucero/MODS-RDF/issues/12)
      * [Principal title](http://github.com/blunalucero/MODS-RDF/issues/12)
      * [Name/Title](http://github.com/blunalucero/MODS-RDF/issues/12)
@@ -30,4 +30,4 @@ If others are interested in one of the topics already assigned, they can either 
 * Melanie Wacker: Nos. 10 and 3
      * [Superfluous Wrappers or Top Level Elements](http://github.com/blunalucero/MODS-RDF/issues/10)
      * [Type attributes for note](http://github.com/blunalucero/MODS-RDF/issues/3)
-
+* Ray Denenberg: Nos. 13 and 3

@@ -5,5 +5,5 @@
           * http://github.com/lcnetdev/marc2bibframe 
           * http://github.com/lcnetdev/marc2bibframe-python
 
-Online readings move to the [Resources page](https://github.com/blunalucero/MODS-RDF/wiki/Resources).
+Online readings were moved to the [Resources page](https://github.com/blunalucero/MODS-RDF/wiki/Resources).
 

@@ -7,6 +7,9 @@ Here are resources and references for the MODS/RDF project, including discussion
 Sample records can be found [at this page.](http://github.com/blunalucero/MODS-RDF/wiki/Sample-records)
 
 ### Discussion Papers
+
+When adding discussion papers, please prepend 'Discussion_paper_' to the filename.
+
 * [Development of a MODS RDF Ontology (Ray Denenberg, Library of Congress, November 4, 2013)](https://github.com/blunalucero/MODS-RDF/blob/master/Discussion_paper_Development_MODS_RDF_Ontology.txt)
 * [MODS RDF Ontology: Authorities (Ray Denenberg, Library of Congress, November 6, 2013)](
 http://github.com/blunalucero/MODS-RDF/blob/master/Discussion_paper_MODS_RDF_Authorities.txt)

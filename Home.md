@@ -4,8 +4,8 @@ The motivation behind this group is the development of a MODS/RDF ontology that 
 
 The basis for this work will be the [LC MODS RDF ontology, and stylesheet.](http://www.loc.gov/standards/mods/modsrdf/)
 
-### Sub-Working Group to Analyze Elements (including assignments)
-
+### [Sub-Working Group to Analyze Elements (including assignments)](http://github.com/blunalucero/MODS-RDF/wiki/Sub-Working-Group-on-Elements)
+For the latest on the assignments, check out the [Issues page](http://github.com/blunalucero/MODS-RDF/issues?labels=topic&state=open).
 ### [Current Members of the Working Group](http://github.com/blunalucero/MODS-RDF/wiki/Member-Profiles)
 [This page](https://github.com/blunalucero/MODS-RDF/wiki/Member-Profiles) gives background and contact information on the current members of the MODS/RDF Working group.
 

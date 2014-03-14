@@ -1,6 +1,6 @@
 ### Sample Records:
 
-Filenaming convention: when loading/creating new sample records in this repository, please prepend the value 'Sample_record_' followed by your filename.
+_Filenaming convention: _when loading/creating new sample records in this repository, please pre-pend the value 'Sample_record_' to your filename (e.g. 'Sample_record_Title.txt').
 
 **MODS RDF Files (with Triples):**
 * [Academic Commons MODS RDF Sample Record (originally ac142234_description.rdf)](http://github.com/blunalucero/MODS-RDF/blob/master/Sample_record_Academic_Commons_MODS_RDF.rdf)

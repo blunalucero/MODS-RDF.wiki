@@ -16,5 +16,4 @@ http://github.com/blunalucero/MODS-RDF/blob/master/Discussion_paper_MODS_RDF_Aut
 * [MODS RDF Ontology: Principal Name, Principal title, and Name/Title (Ray Devenberg, Library of Congress, December 13, 2013)](http://github.com/blunalucero/MODS-RDF/blob/master/Discussion_paper_Principal_Name_Principal_Title_and_Name_Title.txt)
 
 ### Online Readings
-*     _Library MARC Records into Linked Open Data: Challenges and Opportunities_
-     * DOI: dx.doi.org/10.1080/19386389.2013.826074
+*     [_Library MARC Records into Linked Open Data: Challenges and Opportunities_](http://dx.doi.org/10.1080/19386389.2013.826074)

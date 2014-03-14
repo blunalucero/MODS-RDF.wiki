@@ -9,3 +9,25 @@ As part of this discussion, the decision was made to establish a working group (
 ***
 
 The kick-off calls were [Monday, 1/14](http://github.com/blunalucero/MODS-RDF/wiki/Minutes,-Conference-Call,-MODS-RDF-Sub-Working-Group,-pt.-1,-January-14,-2014), and [Wednesday, 1/29](http://github.com/blunalucero/MODS-RDF/wiki/Minutes,-Conference-Call,-MODS-RDF-Sub-Working-Group,-pt.-2,-January-29,-2014). The agenda, minutes, and attendee lists from these meetings can be found on the [Meeting Notes page](http://github.com/blunalucero/MODS-RDF/wiki/Meeting-Notes).
+
+### Assignments:
+If others are interested in one of the topics already assigned, they can either volunteer to work on it as well or contribute by using the issues feature on GitHub and/or adding use cases.
+
+* Myung-ja Ha: Nos. 12 and 6
+     * [Principal Name](http://github.com/blunalucero/MODS-RDF/issues/12)
+     * [Principal title](http://github.com/blunalucero/MODS-RDF/issues/12)
+     * [Name/Title](http://github.com/blunalucero/MODS-RDF/issues/12)
+     * [Vocabulary term as object of a triple: Should MODS RDF use the same property for expressing a vocabulary term as literal or URI?](http://github.com/blunalucero/MODS-RDF/issues/6)
+* Robert Hilliker: Nos. 8 and 9
+     * [Type attributes for abstract](http://github.com/blunalucero/MODS-RDF/issues/8)
+     * [accessCondition](http://github.com/blunalucero/MODS-RDF/issues/8)
+     * [tableOfContents](http://github.com/blunalucero/MODS-RDF/issues/8)
+     * [targetAudience](http://github.com/blunalucero/MODS-RDF/issues/8)
+     * [Enumerated types for titleInfo and relatedItem](http://github.com/blunalucero/MODS-RDF/issues/9)
+* Jeff Mixter: Nos. 2 and 5
+     * [Defining properties for roles](http://github.com/blunalucero/MODS-RDF/issues/2)
+     * [Authorities: Should MODS RDF adopt the BIBFRAME approach (abstraction layer)?](http://github.com/blunalucero/MODS-RDF/issues/5)
+* Melanie Wacker: Nos. 10 and 3
+     * [Superfluous Wrappers or Top Level Elements](http://github.com/blunalucero/MODS-RDF/issues/10)
+     * [Type attributes for note](http://github.com/blunalucero/MODS-RDF/issues/3)
+

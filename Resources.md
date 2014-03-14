@@ -8,7 +8,7 @@ Sample records can be found [at this page.](http://github.com/blunalucero/MODS-R
 
 ### Discussion Papers
 
-When adding discussion papers, please prepend 'Discussion_paper_' to the filename.
+_Filenaming convention_: when loading/creating new discussion papers in this repository, please pre-pend the value 'Discussion_paper_' to your filename (e.g. 'Discussion_paper_Title.txt')
 
 * [Development of a MODS RDF Ontology (Ray Denenberg, Library of Congress, November 4, 2013)](https://github.com/blunalucero/MODS-RDF/blob/master/Discussion_paper_Development_MODS_RDF_Ontology.txt)
 * [MODS RDF Ontology: Authorities (Ray Denenberg, Library of Congress, November 6, 2013)](

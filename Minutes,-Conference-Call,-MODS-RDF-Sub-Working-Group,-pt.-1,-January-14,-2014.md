@@ -2,8 +2,8 @@ Present: MJ Ha, Rob Hilliker, Jeff Mixter, Melanie Wacker
 ### Agenda:
 1. [Review Github page](http://github.com/blunalucero/MODS-RDF)
 1. [Review topic list](http://github.com/blunalucero/MODS-RDF/issues?labels=topic&state=open)
-1.      Changes needed?
-1.      Additions needed?
+     1.      Changes needed?
+     1.      Additions needed?
 1. Assign tasks
 1. Agree on time frame 
 

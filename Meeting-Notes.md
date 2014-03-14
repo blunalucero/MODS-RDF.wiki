@@ -1,9 +1,9 @@
-## MODS/RDF Meeting Notes
+### MODS/RDF Meeting Notes
 
 * [Teleconference 1: December 17, 2013](http://github.com/blunalucero/MODS-RDF/wiki/Minutes,-Conference-Call,-MODS-RDF-Working-Group,-December-17,-2013)
 
 
-## MODS Elements Sub-WG Meeting Notes
+### MODS Elements Sub-WG Meeting Notes
 
 * Kick-off calls:
      * [First group: Monday, 1/14/2014 @ 9 am (EST)](http://github.com/blunalucero/MODS-RDF/wiki/Minutes,-Conference-Call,-MODS-RDF-Sub-Working-Group,-pt.-1,-January-14,-2014)

@@ -6,13 +6,14 @@ The basis for this work will be the [LC MODS RDF ontology, and stylesheet.](http
 
 ### Sub-Working Group to Analyze Elements (including assignments)
 
-### [Current Members of the Working Group](https://github.com/blunalucero/MODS-RDF/wiki/Member-Profiles)
+### [Current Members of the Working Group](http://github.com/blunalucero/MODS-RDF/wiki/Member-Profiles)
 [This page](https://github.com/blunalucero/MODS-RDF/wiki/Member-Profiles) gives background and contact information on the current members of the MODS/RDF Working group.
 
 ### [Meeting Minutes and Notes](http://github.com/blunalucero/MODS-RDF/wiki/Meeting-Notes)
 [This page](http://github.com/blunalucero/MODS-RDF/wiki/Meeting-Notes) links to includes minutes, notes and agendas (when available) for both the main Working Group as well as any Sub-Groups.
 
-### [Resources](https://github.com/blunalucero/MODS-RDF/wiki/Resources)
+### [Resources](http://github.com/blunalucero/MODS-RDF/wiki/Resources)
 [This page](https://github.com/blunalucero/MODS-RDF/wiki/Resources) contains resources, including discussion papers, websites, sample records, etc.
 
-### Related Projects
+### [Related Projects](http://github.com/blunalucero/MODS-RDF/wiki/Related-Projects)
+[This page](http://github.com/blunalucero/MODS-RDF/wiki/Related-Projects) has links to description so of other projects using or experimenting with MOD RDF (such as Bibframe).

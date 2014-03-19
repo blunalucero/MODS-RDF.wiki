@@ -31,6 +31,8 @@ If others are interested in one of the topics already assigned, they can either 
      * [Superfluous Wrappers or Top Level Elements](http://github.com/blunalucero/MODS-RDF/issues/10)
      * [Type attributes for note](http://github.com/blunalucero/MODS-RDF/issues/3)
 * Ray Denenberg: Nos. 13 and 5
+     * [Relationship to MADS/RDF](http://github.com/blunalucero/MODS-RDF/issues/13)
+     * [Authorities: Should MODS RDF adopt the BIBFRAME approach (abstraction layer)?](http://github.com/blunalucero/MODS-RDF/issues/5)
 * Rebecca Guenther: Nos. 3 and 5?
 * Brian Luna Lucero: No. 4
      * [RelatedItem](http://github.com/blunalucero/MODS-RDF/issues/4)

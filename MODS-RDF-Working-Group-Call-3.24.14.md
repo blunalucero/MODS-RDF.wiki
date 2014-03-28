@@ -1,6 +1,6 @@
 
-
 Present: Ray, Rebecca, Jeff, Melanie, Simone, Brian, Amy, Kathryn
+Minutes: Kathryn
 
 1. Authories: Should we go with BIBFRAME (BF) model or have direct properties?
 

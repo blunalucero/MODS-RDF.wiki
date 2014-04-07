@@ -8,7 +8,7 @@ Sources consulted:
 The following note types should be carried over into MODS RDF and expressed as properties. These types a) appear to be essential and b) and have no other home in RDF 
 
 * Acquisition (MODS; BF: immediateAcquisition) 
-* Citation/reference (MODS, BF: preferredCitation) 
+* Citation/reference (MODS, BF: ) 
 * Credits (MODS: creation/production credits; BF:creditsNote) 
 * Performers (MODS; BF: performerNote) 
 * Ownership (MODS; BF:custodialHistory) 

@@ -6,39 +6,39 @@ May 20, 2014
 **Minutes:** Brian Luna Lucero
 
 ###1. Vocabulary term as object of a triple.  
-Melanie: This relates to many other possible properties. Consensus here will help elsewhere. In general, the comments on GitHub are in favor of one property.
-Rob: Would we split literals and URIs?
-Ray: What would be the range of a single property?
-Melanie: Jeff said that we don’t need to define a range.
-Jeff: Right, we could suggest but not define the range in order to avoid duplication of elements.
-Melanie: It was also suggested on GitHub that we could use a stylesheet that uses a URI if there is a vocabulary and a blank node if there is none. Does anyone want two properties?
-Ray: I am not in favor or against, but we should align with BIBFRAME wherever possible. The argument for a defined range is that you should have some predictability, but that hasn’t been borne out.
-Rob: It sounds like we are all comfortable with a single property.
-Melanie: Should we declare a range or should we let a stylesheet decide on URI or blank node?
-Ray: Blank nodes suggest multiple properties. What are they?
-Rebecca: Language was the example given.
-Jeff: A stylesheet could look for element strings and test them against a vocabulary then convert it to a property. If the element wasn’t present in a vocabulary, it would create a blank node with a label.
-Simone: What about records in other languages using vocabularies in other languages?
-Rebecca: There are well defined vocabularies that have been used for languages.
-Melanie: We can go with this method for now and test it against use cases.
-Rob: Kevin Ford suggested that the best path is to begin collecting sample records and experimenting on the outcome of xslt transformations. These tests would surface issues that we haven’t considered.
-Ray: On the issue of efficiency: I don’t think that relates to the stylesheet. We are trying to come up with an ontology first and then create a stylesheet that supports the ontology. We shouldn’t test stylesheets before the ontology is ready.
-Melanie: Should we decide this for all properties or on a case by case basis?
-Rebecca: How many elements fall into this situation?
-Melanie: I went through the whole ontology and there are quite a few.
-Simone: We should have a general strategy that is agnostic to property and deal with exceptions as they arise. 
-Melanie: One issue was classification. The MODS XML guidelines allows to either code only the classification or classification plus book number which is technically more a shelf location.
-Rob: If you have a situation where two things look like a URI and literal of the same thing, but they really aren’t, that would cause a problem.
-Melanie: Does anyone have a suggestion for dealing with classification?
-Rob: There’s data in both. My comment was that you don’t want to imply that they are equivalent when they are not. Where in MODS/RDF does classification go?
-Ray: It is a top level element.
-Rebecca: We don’t distinguish between classifications and classifications with call numbers.
-Rob: Do we have a way to go from one element to another?
-Ray: It might not be feasible to make the ontology work for all existing records. We should consider it to be for new cataloging.
-Rebecca: Maybe we should just call them literals and move on. That’s the safer choice.
-Melanie: We should be allowing for literals and URIs.
-Rebecca: Maybe it can be discussed later on.
-Simone: It may not be optimal, but it is moving in the right direction.
+**Melanie:** This relates to many other possible properties. Consensus here will help elsewhere. In general, the comments on GitHub are in favor of one property.
+**Rob:** Would we split literals and URIs?
+**Ray:** What would be the range of a single property?
+**Melanie:** Jeff said that we don’t need to define a range.
+**Jeff:** Right, we could suggest but not define the range in order to avoid duplication of elements.
+**Melanie:** It was also suggested on GitHub that we could use a stylesheet that uses a URI if there is a vocabulary and a blank node if there is none. Does anyone want two properties?
+**Ray:** I am not in favor or against, but we should align with BIBFRAME wherever possible. The argument for a defined range is that you should have some predictability, but that hasn’t been borne out.
+**Rob:** It sounds like we are all comfortable with a single property.
+**Melanie:** Should we declare a range or should we let a stylesheet decide on URI or blank node?
+**Ray:** Blank nodes suggest multiple properties. What are they?
+**Rebecca:** Language was the example given.
+**Jeff:** A stylesheet could look for element strings and test them against a vocabulary then convert it to a property. If the element wasn’t present in a vocabulary, it would create a blank node with a label.
+**Simone:** What about records in other languages using vocabularies in other languages?
+**Rebecca:** There are well defined vocabularies that have been used for languages.
+**Melanie:** We can go with this method for now and test it against use cases.
+**Rob:** Kevin Ford suggested that the best path is to begin collecting sample records and experimenting on the outcome of xslt transformations. These tests would surface issues that we haven’t considered.
+**Ray:** On the issue of efficiency: I don’t think that relates to the stylesheet. We are trying to come up with an ontology first and then create a stylesheet that supports the ontology. We shouldn’t test stylesheets before the ontology is ready.
+**Melanie:** Should we decide this for all properties or on a case by case basis?
+**Rebecca:** How many elements fall into this situation?
+**Melanie:** I went through the whole ontology and there are quite a few.
+**Simone:** We should have a general strategy that is agnostic to property and deal with exceptions as they arise. 
+**Melanie:** One issue was classification. The MODS XML guidelines allows to either code only the classification or classification plus book number which is technically more a shelf location.
+**Rob:** If you have a situation where two things look like a URI and literal of the same thing, but they really aren’t, that would cause a problem.
+**Melanie:** Does anyone have a suggestion for dealing with classification?
+**Rob:** There’s data in both. My comment was that you don’t want to imply that they are equivalent when they are not. Where in MODS/RDF does classification go?
+**Ray:** It is a top level element.
+**Rebecca:** We don’t distinguish between classifications and classifications with call numbers.
+**Rob:** Do we have a way to go from one element to another?
+**Ray:** It might not be feasible to make the ontology work for all existing records. We should consider it to be for new cataloging.
+**Rebecca:** Maybe we should just call them literals and move on. That’s the safer choice.
+**Melanie:** We should be allowing for literals and URIs.
+**Rebecca:** Maybe it can be discussed later on.
+**Simone:** It may not be optimal, but it is moving in the right direction.
 
 ###Elements  for abstract, accessCondition, tableOfContents
 Melanie: Should we carry over type elements? The current MODS/RDF ignores type altogether.

@@ -16,7 +16,7 @@ The following note types should be carried over into MODS RDF and expressed as p
 * Thesis (MODS; BF: dissertationNote)
 * Funding (MODS)
 * Exhibitions (MODS)
-* Medium of performance (MODS; BF: musicMediumNote (Literal), musicMedium (URI))
+* Medium of performance (BF: musicMediumNote (Literal), musicMedium (URI))
 
 Also considered were the note types used under physicalDescription. 
 Only the general note should be carried over into MODS RDF, but none of the note types.

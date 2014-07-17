@@ -10,3 +10,5 @@
      * [Second group: Wednesday, 1/29/2014 @ 10 am (EST)](http://github.com/blunalucero/MODS-RDF/wiki/Minutes,-Conference-Call,-MODS-RDF-Sub-Working-Group,-pt.-2,-January-29,-2014)
 
 * [MODS/RDF Working Group Call 3.24.14] (https://github.com/blunalucero/MODS-RDF/wiki/MODS-RDF-Working-Group-Call-3.24.14)
+
+* [MODS/RDF Sub-Working Group call 07.07.2014] (https://github.com/blunalucero/MODS-RDF/wiki/Minutes,-Conference-Call,-MODS-RDF-Sub-Working-Group,-pt.-1,-July-7,-2014)

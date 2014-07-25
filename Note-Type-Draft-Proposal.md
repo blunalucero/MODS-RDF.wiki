@@ -5,7 +5,7 @@ Sources consulted:
 * BIBFRAME
 * RDA to MODS mapping table
 
-The following note types should be carried over into MODS RDF and expressed as properties. These types a) appear to be essential and b) and have no other home in RDF 
+The following note types should be carried over into MODS RDF and expressed as properties. These types a) appear to be essential and b) and have no other home in MODS RDF 
 
 * Acquisition (MODS; BF: immediateAcquisition) 
 * Citation/reference (MODS, BF: ) 

@@ -2,15 +2,15 @@
 
 Minutes: Brian
 
-##targetAudience
+###targetAudience
 https://github.com/blunalucero/MODS-RDF/issues/8
 **Melanie:** targetAudience will be treated as a simple triple with a single property. Since nobody has any concerns, that is what we will do.
 
-##Physical Description 
+###Physical Description 
 https://github.com/blunalucero/MODS-RDF/issues/18
 **Melanie:** Elimination of the physical description wrapper. We will treat as direct properties, not use sub elements
 
-## Enumerated types for titleInfo (issue 9)
+### Enumerated types for titleInfo (issue 9)
 https://github.com/blunalucero/MODS-RDF/issues/9
 **Ray:** You noted that MODS is bound to MADS. I don't know if we agreed to continue that. In this revised ontology for authorities and titles, we would be able to link out to any ontology. I would retain titleUniform and titlePrincipal. I suggest allowing replication of all the information inline and not pointing to an external file. I can't see any reason not to allow properties for the other title types.
 **Melanie:** We would be allowing for either alternative (MADS or other ontology)?
@@ -47,7 +47,7 @@ https://github.com/blunalucero/MODS-RDF/issues/9
 **Ray:** Uniform, alternative, principal title would have Class=Title as their range.
 **Jeff:** We would be creating a slightly closed world.
 
-##Authority
+###Authority
 **Melanie:** Should we use the direct approach or the bibframe approach? Kevin Ford came up with a new model
 **Ray:** Not a new model but a suggestion to redefine key terms that satisfy everyone. The main stumbling block has been that VIAF resource can't be the object of VIAF "has authority". The former definition of an authority was confusing. New definition- Authority represents a key concept or thing. Person would be a person, real or fictional. Does that satisfy the issue.
 **Jeff:** Was there any discussion on the direct or indirect approach. It seems unnecessary to create an authority class that has a VIAF URI for the "has authority"
@@ -62,7 +62,7 @@ https://github.com/blunalucero/MODS-RDF/issues/9
 **Jeff:** If the record adds nothing to the description it should point to an authority. Should we create a MODS Person class?
 **Ray:** I you have the property "creator" are you saying it shouldn't have a range? If it goes to an external URI, you can say it has range, Class=person.
 
-##To-Dos
+###To-Dos
 Jeff will draft OWL examples showing a MODS person class (sent to MODS RDF list 7/18/2014)
 
 

@@ -36,9 +36,9 @@ https://github.com/blunalucero/MODS-RDF/issues/9
 
 **Rob:** RelatedItem, all the types got translated to separate properties.
 
-** Ray:**Title and relatedItem are really different issues.
+**Ray:**Title and relatedItem are really different issues.
 
-** Melanie:** I will break it up into separate issues on GitHub (done, mw 7/21/2014)
+**Melanie:** I will break it up into separate issues on GitHub (done, mw 7/21/2014)
 
 **Ray:** What about extensibility?
 

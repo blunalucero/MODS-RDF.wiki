@@ -1,6 +1,6 @@
 # MODS-RDF working group call October 3, 2014
 
-**Present:** Melanie Wacker, Ray Denenberg, Rebecca Guenther, Kathryn Pope, Brian Luna Lucero, Christina Harlow, Jeff Mixter, Rob Hilliker, Tracy Meehleib
+**Present:** Melanie Wacker, Ray Denenberg, Rebecca Guenther, Kathryn Pope, Brian Luna Lucero, Christina Harlow, Jeff Mixter, Rob Hilliker, Tracy Meehleib, Myung-Ja Han
 
 Minutes: Brian
 

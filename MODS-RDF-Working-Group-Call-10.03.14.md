@@ -52,4 +52,4 @@ https://github.com/blunalucero/MODS-RDF/issues/5
 **Jeff:** It doesn't matter. If there is a more popular namespace for a term, people will start using it.  
 **Melanie:** We will keep the properties we have defined but allow for addition of others not covered by MODS/RDF.
 
-
+Next call tentatively scheduled for Nov. 7th

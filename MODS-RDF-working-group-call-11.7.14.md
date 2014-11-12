@@ -8,10 +8,8 @@ Minutes: Brian
 ## Holdings (continued from last call)
 https://github.com/blunalucero/MODS-RDF/issues/22
 
-**Melanie:** MJ pointed out that they are capturing copy number and barcode information in their records in Illinois.
-
-**Ray:** It's not a good approach to use all vocabulary from one namespace and only a couple from another namespace.
-
+**Melanie:** MJ pointed out that they are capturing copy number and barcode information in their records in Illinois.  
+**Ray:** It's not a good approach to use all vocabulary from one namespace and only a couple from another namespace.  
 **Jeff:** I agree, it would be best to have one namespace. Otherwise, it will cause confusion for users.
 
 **Ray:** Would adding new elements to MODS resolve the problem for the vocabulary?

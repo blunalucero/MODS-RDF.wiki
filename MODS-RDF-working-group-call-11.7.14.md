@@ -59,5 +59,5 @@ https://github.com/blunalucero/MODS-RDF/issues/15
 **Ray:** We shouldn't use those verbs gratuitously when the use is clear.  
 **Rebecca:** We set up some naming conventions that favored shorter labels in Bibframe.  
 **Melanie:** I suggest that we update the stylesheet so that we can start transforming records to see if they come out the way they want. Christina and Jeff will work on updates.
-
-Topics not discussed will be addressed in next call on 11/14.
+*****
+Topics not discussed (*Should MODS RDF parse out subTitle, partNumber, partName, and nonSort?* and *Updating stylesheet/testing data*) will be addressed in next call on 11/14.

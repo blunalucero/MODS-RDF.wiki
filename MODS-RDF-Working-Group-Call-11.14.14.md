@@ -18,7 +18,7 @@ Reviewing the Notes from last meeting (11/7/2014):
 
 ## Breaking out the title:
 
-* Ray: I posted suggestion on how to handle this last week. [link]
+* Ray: I posted suggestion on how to handle this last week.
 * Melanie: Initially, the discussion was on whether it is worthwhile to break out the title/subtitle, or to leave this as one string.
     *  A pro is to have that level of granularity, but is there ever a use case for displaying separated sub-title?
     *  The discussion of a part name, part number is a separate issue [discussed below].
@@ -57,7 +57,7 @@ Reviewing the Notes from last meeting (11/7/2014):
         * Ray: There is some confusion about what part is used for, and is this an appropriate use for part?
         * Rob: It may be used as top level element to designate physical part, or under related Item for designation of a part within a host parent item. It is the structural part of a resource rather than an intellectual part.
         * Ray: Maybe that is the appropriate place to deal with it then, and date, volume, issue would fit in there.
-        * Melanie: looking at last week’s example [link], for part title, uses were part-name.
+        * Melanie: looking at last week’s example, for part title, uses were part-name.
         * Rob: Under element description type, the suggested values include part… this works exactly with what we are trying to address, and date is part of that.
         * Rob: This is exactly the kind of use case for this in a particular Monitor-Journals [?] project, to handle parsing of articles in different issues, volumes, so on, so it is used in exactly the same way that it is described.
         * Ray agrees.
@@ -108,7 +108,7 @@ Reviewing the Notes from last meeting (11/7/2014):
         * The point being that a particular resource compares what type of classification it is within the resource itself, so if it is reused outside of BIBFRAME, it can convey that information, where if you convey through BF property, can only be revealed in context of BF.
         * As standalone resource, it conveys its type.
     * Ray’s Suggestion: Lets take a similar approach to identifiers, where the property is identifier. Instead of using the vocabulary term as property, just have one property identifier, and the resource takes on that class.
-    * Example is in Ray’s GitHub issue [link]
+    * Example is in Ray’s [GitHub issue](https://github.com/blunalucero/MODS-RDF/issues/25)
         * Class is ISSN/ISBN
         * With identifiers there actually is a vocabulary, don’t necessarily have a URI for them, maybe case isn’t as strong for ids.
 * Melanie: So this version wouldn’t make a differentiation between no vocabulary and vocabulary?

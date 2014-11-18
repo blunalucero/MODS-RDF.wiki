@@ -6,10 +6,12 @@ Reviewing the Notes from last meeting (11/7/2014):
 
 #Holdings:
 * Rob: Discussion and resolution seems good.
+
 #Hierarchical Geographic:
 *Rob: the group should wait on updates to MADS-RDF and let this issue be handled there
 *Melanie: agrees, although we recognize that an update to MADS/RDF may take some time
 *Rob: That is okay, and agreement that MADS-RDF is where solution to this discussion should happen.
+
 #Parts:
 *Melanie: There were so few use cases for this that we decided to leave as is. People who have the ability to use this should do so.
 *Rob: as Rebecca pointed out and as he has seen, for example at Princeton for certain special collections, they break it down to recto/verso of page. This seems excessive, but if you have something of high value, you might want or need that level of detail. With this in mind, Rob agrees with previous notes and discussion.

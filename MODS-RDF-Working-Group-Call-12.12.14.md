@@ -1,6 +1,6 @@
 # MODS-RDF working group call December 12, 2014
 
-**Present:** Melanie Wacker, Ray Denenberg, Rebecca Guenther, Brian Luna Lucero, Myung-Ja Han, Amy Nurnberger, Christina Harlow, Martha Tinney, Peter, Christina Harlow, Jeff Mixter  
+**Present:** Melanie Wacker, Ray Denenberg, Rebecca Guenther, Brian Luna Lucero, Myung-Ja Han, Amy Nurnberger, Christina Harlow, Martha Tenney, Peter, Christina Harlow, Jeff Mixter  
 
 Minutes: Brian & Christina
 
@@ -22,9 +22,11 @@ Minutes: Brian & Christina
 ##Cartographics  
 **Ray:** You don't want cartographics to be a simple subject, you want it combined with something else. It should be a top-level property.  
 **Rebecca:** Can we make it a property and specify whether it relates to subject or some other aspect?  
-**Ray:** It could occur as an element and could be represented in a subject.  
+**Ray:** It could occur as a top-level element and could be represented in a subject.  
 
 ##Genre  
 **Melanie:** It shows up in two different places in in MODS- Top Level Element, and part of complex subjects. Should we model it like we are modeling simple subjects?  
 **Rebecca:** If it is about something, that should be a subject-topic while if it is something that should be genre.  
-**Ray:** So there should be no such element "subject-genre".  
+**Melanie:** back in the day, MARC didn’t distinguish between subfield x and subfield v in subjects.
+**Ray:** So there should be no such element "subject-genre" - genre can't be the only or the first under a subject.
+**Rebecca:** It is tied to the rules of thesauri and vocabularies.

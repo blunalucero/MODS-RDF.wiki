@@ -1,6 +1,6 @@
 # MODS-RDF working group call December 12, 2014
 
-**Present:** Melanie Wacker, Ray Denenberg, Rebecca Guenther, Brian Luna Lucero, Myung-Ja Han, Amy Nurnberger, Christina Harlow, Martha Tenney, Peter, Christina Harlow, Jeff Mixter  
+**Present:** Melanie Wacker, Ray Denenberg, Rebecca Guenther, Brian Luna Lucero, Myung-Ja Han, Amy Nurnberger, Christina Harlow, Martha Tenney, Peter, Jeff Mixter  
 
 Minutes: Brian & Christina
 

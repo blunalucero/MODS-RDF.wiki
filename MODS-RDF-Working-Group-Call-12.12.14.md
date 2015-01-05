@@ -2,14 +2,21 @@
 
 **Present:** Melanie Wacker, Ray Denenberg, Rebecca Guenther, Brian Luna Lucero, Myung-Ja Han, Amy Nurnberger, Christina Harlow, Martha Tinney, Peter, Christina Harlow, Jeff Mixter  
 
-Minutes: Brian  
+Minutes: Brian & Christina
 
 ##Subject  
 **Melanie:** We haven't dealt with authorities for subjects. I would like to have the ability to link out to authority files as we are doing with names. Bibframe uses the hasAuthority relationship. Would we want to model it the same as Bibframe or more like the way we are using names.  
-**Jeff:** If you had a simple property and linked it out to an authority URI, it should work the way names do. I don't see a reason to cache the string locally. To do that, you would have to create your own entity. That works if you are in a siloed dataset, but not if you are sharing data. Problems may arise when using LCSH combinations that aren't authorized and don't have URIs.  
+**Jeff:** If you had a simple property and linked it out to an authority URI, it [subjects] should work the way names do. I don't see a reason to cache the string locally. To do that, you would have to create your own entity. That works if you are in a siloed dataset, but not if you are sharing data. Problems may arise when using LCSH combinations that aren't authorized and don't have URIs.  
+**Ray**: In LC-MODS/RDF, we have property subjectTopic and then the object of that is MADS.
 **Rebecca:** Does MADS RDF solve the subject problem?  
-**Ray:** I don't think we should make MADS RDF mandatory.  
-**Myung-Ja:** In our library, we render complex categories as strings and use a collection of subjects to also describe other topics, geographics, etc.    
+**Ray:** That is one way to address it, but I don't think we should make MADS RDF mandatory.  
+**Myung-Ja:** MADS/RDF can help - if complex subject, there is way to handle it in MADS/RDF. In our library, we render complex categories as strings and use a collection of subjects to also describe other topics, geographics, etc.    
+**Ray:** Problem occurs when you don’t have a URI that combines subjects.
+**Myung-Ja:** If we cannot find URI for string for complex subjects, then we use strings as label, then URI can be used for each component, and they are under that complex subject.
+**Melanie:** Is that data you made available in your catalog data dump? So we can see this?
+**Myung-Ja:** Yes. What Jeff and Ray said makes sense. But we can use the simple subject URIs.
+**Ray:** if all else fails, use the MADS URI. But with one property or many properties? Say subject:About or subject:Geographic, subject:Title, etc. Advantage of having one is simplicity, but I don’t know.
+**Jeff:** subject:about, then the subproperties will be best approach
 **Melanie:** Does that sound workable to everybody? (General agreement)  
 
 ##Cartographics  

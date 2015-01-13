@@ -20,9 +20,9 @@ Minutes: Brian & Christina
 **Melanie:** Does that sound workable to everybody? (General agreement)  
 
 ##Cartographics  
-**Ray:** You don't want cartographics to be a simple subject, you want it combined with something else. It should be a top-level property.  
+**Ray:** You don't want cartographics to be a simple subject, you want it combined with something else. It should be a top-level property. Rebecca suggested that cartographic should be stand-alone, top level property.
 **Rebecca:** Can we make it a property and specify whether it relates to subject or some other aspect?  
-**Ray:** It could occur as a top-level element and could be represented in a subject.  
+**Ray, Melanie:** It could occur as a top-level element and could be represented in a subject (both places) to be able to represent, for example, coordinates of the resource itself or of the subject of the resource.
 
 ##Genre  
 **Melanie:** It shows up in two different places in in MODS- Top Level Element, and part of complex subjects. Should we model it like we are modeling simple subjects?  
